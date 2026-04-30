@@ -1,0 +1,80 @@
+export const auth = {
+    login: {
+        title: "Sign In",
+        subtitle: "Welcome back! Please sign in to your account",
+        email: "Email",
+        emailPlaceholder: "Enter your email address",
+        password: "Password",
+        passwordPlaceholder: "Enter your password",
+        rememberMe: "Remember me",
+        forgotPassword: "Forgot password?",
+        appName: "Al-Bayan",
+        adminPanel: "Admin Dashboard",
+        adminLoginTitle: "Admin Login",
+        adminLoginDescription: "This area is for administrators only",
+        signInButton: "Sign In",
+        noAccount: "Don't have an account?",
+        signUp: "Sign up",
+        successMessage: "Successfully signed in!",
+        errorMessage: "Invalid email or password",
+        signingIn: "Signing in...",
+        validation: {
+            emailRequired: "Email is required",
+            emailInvalid: "Please enter a valid email address",
+            passwordRequired: "Password is required",
+            passwordMinLength: "Password must be at least 8 characters"
+        }
+    },
+    register: {
+        title: "Sign Up",
+        subtitle: "Create your account to get started",
+        firstName: "First Name",
+        firstNamePlaceholder: "Enter your first name",
+        lastName: "Last Name",
+        lastNamePlaceholder: "Enter your last name",
+        email: "Email",
+        emailPlaceholder: "Enter your email address",
+        password: "Password",
+        passwordPlaceholder: "Create a password",
+        confirmPassword: "Confirm Password",
+        confirmPasswordPlaceholder: "Confirm your password",
+        agreeTerms: "I agree to the Terms of Service and Privacy Policy",
+        showPassword: "Show password",
+        hidePassword: "Hide password",
+        creatingAccount: "Creating account...",
+        signUpButton: "Sign Up",
+        hasAccount: "Already have an account?",
+        signIn: "Sign in",
+        successMessage: "Account created successfully!",
+        errorMessage: "Failed to create account",
+        validation: {
+            firstNameRequired: "First name is required",
+            lastNameRequired: "Last name is required",
+            emailRequired: "Email is required",
+            emailInvalid: "Please enter a valid email address",
+            passwordRequired: "Password is required",
+            passwordMinLength: "Password must be at least 8 characters",
+            confirmPasswordRequired: "Please confirm your password",
+            passwordMismatch: "Passwords do not match",
+            termsRequired: "You must agree to the terms and conditions"
+        }
+    },
+    forgotPassword: {
+        title: "Reset Password",
+        subtitle: "Enter your email address and we'll send you a link to reset your password",
+        email: "Email",
+        emailPlaceholder: "Enter your email address",
+        sendResetLink: "Send Reset Link",
+        backToLogin: "Back to Sign In",
+        successMessage: "Reset link sent to your email",
+        errorMessage: "Failed to send reset link",
+        sending: "Sending...",
+        resetSent: "Password reset link has been sent to your email.",
+        checkEmail: "Check your inbox or spam folder.",
+        rememberPassword: "Remember your password?",
+        validation: {
+            emailRequired: "Email is required",
+            emailInvalid: "Please enter a valid email address"
+        }
+    }
+}
